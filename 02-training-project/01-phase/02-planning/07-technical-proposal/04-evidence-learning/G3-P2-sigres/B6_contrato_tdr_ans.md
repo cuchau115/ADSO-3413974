@@ -39,7 +39,7 @@
 | Métrica | Valor | Ventana | Fuente | Compensación |
 |---|---|---|---|---|
 | Disponibilidad | 99,5% | Mensual | UptimeRobot/CloudWatch | Crédito 5% de mensualidad por cada 0,1% por debajo |
-| API p95 | ≤200 ms | Diario | APM | Crédito 3% por día sostenido >500 ms |
+| API p95 | ≤200 ms | Diario | APM (Datadog/Grafana) | Crédito 3% por día sostenido >500 ms |
 | RPO / RTO | RPO 15 min / RTO 4 h | Por evento | Logs y prueba de restauración | Reejecución sin cargo + 2% |
 | Carga frontend | ≤3 s | Diario | Lighthouse/Web Vitals | Corrección prioritaria sin cargo |
 | Corrección crítica | 8 horas hábiles | Por incidente | Mesa de ayuda | Escalamiento sin cargo |
