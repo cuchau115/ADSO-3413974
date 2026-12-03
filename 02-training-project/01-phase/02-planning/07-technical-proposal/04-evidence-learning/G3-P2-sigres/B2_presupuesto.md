@@ -30,15 +30,15 @@
 
 | Concepto | Fórmula | COP |
 |---|---|---:|
-| Subtotal 12 meses sin IVA | `SUMA(Subtotal 12m)` | 46.936.000 |
+| Subtotal 12 meses sin IVA | `SUMA(Subtotal 12m)` | 46.256.000 |
 | Contingencia | `Suma VE riesgos R1-R6 mitigados/transferidos` | 700.000 |
-| Subtotal con contingencia | `Subtotal + Contingencia` | 47.636.000 |
+| Subtotal con contingencia | `Subtotal + Contingencia` | 46.956.000 |
 | Descuento comercial negociado | `Ajuste del presupuesto para preservar el tope` | -686.840 |
-| Total sin IVA | `Subtotal con contingencia + descuento` | 46.949.160 |
-| IVA 19% | `Total sin IVA × 19%` | 8.920.340 |
-| Total con IVA | `Total sin IVA + IVA` | 55.869.500 |
+| Total sin IVA | `Subtotal con contingencia + descuento` | 46.269.160 |
+| IVA 19% | `Total sin IVA × 19%` | 8.791.140 |
+| Total con IVA | `Total sin IVA + IVA` | 55.060.300 |
 | Margen | `20% sobre precio` | 20% |
-| Utilidad | `Costo con IVA × 20% / 80%` | 13.967.375 |
-| Precio de venta | `Costo con IVA / (1 - 20%)` | 69.836.875 |
+| Utilidad | `Costo con IVA × 20% / 80%` | 13.765.075 |
+| Precio de venta | `Costo con IVA / (1 - 20%)` | 68.825.375 |
 
-El precio de venta queda 163.125 COP por debajo del tope de 70.000.000 COP.
+El precio de venta queda 1.174.625 COP por debajo del tope de 70.000.000 COP.

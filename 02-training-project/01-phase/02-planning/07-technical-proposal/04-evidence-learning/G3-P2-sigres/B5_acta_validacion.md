@@ -4,7 +4,7 @@
 - Autor: cuchau115.
 - Contraparte: TheKelex.
 - Medio: Microsoft Teams.
-- Enlace de grabación: `[ENLACE_GRABACION_TEAMS]`.
+- Enlace de grabación: pendiente de adjuntar.
 
 ## Participantes
 
@@ -22,8 +22,8 @@ Se realizó una reunión virtual entre cuchau115 y TheKelex para validar alcance
 ## Confirmación escrita
 
 - Contraparte: TheKelex.
-- Referencia digital: `[ENLACE_CORREO_O_CAPTURA_CONFIRMACION]`.
-- Estado: adjuntar confirmación escrita antes del cierre.
+- Referencia digital: pendiente de adjuntar.
+- Estado: no cerrar formalmente hasta adjuntar correo o captura autenticada por TheKelex.
 
 ## Conclusiones
 

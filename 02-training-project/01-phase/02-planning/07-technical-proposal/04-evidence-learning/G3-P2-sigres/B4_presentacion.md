@@ -2,7 +2,7 @@
 
 ## 1. Propósito de negociación
 - Objetivo: acordar desarrollo, despliegue y soporte para dos sedes.
-- Posición ideal: 69.836.875 COP, entrega en 48 días y disponibilidad 99,5%.
+- Posición ideal: 68.825.375 COP, entrega en 50 días y disponibilidad 99,5%.
 - Posición mínima: mantener alcance funcional y precio máximo de 70.000.000 COP.
 - BATNA: continuar con la operación actual más mejoras manuales o contratar SaaS solo si demuestra integración y costo superiores.
 
@@ -27,15 +27,15 @@
 - Licencia MIT.
 
 ## 5. Costo
-- Subtotal sin IVA: 46.936.000 COP.
+- Subtotal sin IVA: 46.256.000 COP.
 - Contingencia: 700.000 COP.
-- Total sin IVA después de ajuste: 46.949.160 COP.
-- IVA 19%: 8.920.340 COP.
-- Total con IVA: 55.869.500 COP.
-- Precio con margen 20%: 69.836.875 COP.
+- Total sin IVA después de ajuste: 46.269.160 COP.
+- IVA 19%: 8.791.140 COP.
+- Total con IVA: 55.060.300 COP.
+- Precio con margen 20%: 68.825.375 COP.
 
 ## 6. Plazo
-- 48 días hábiles.
+- 50 días hábiles, incluyendo responsive móvil.
 - Ruta crítica: alcance, arquitectura, datos, backend, pruebas, recuperación, despliegue y aceptación.
 - Módulo delivery: fase 2.
 
