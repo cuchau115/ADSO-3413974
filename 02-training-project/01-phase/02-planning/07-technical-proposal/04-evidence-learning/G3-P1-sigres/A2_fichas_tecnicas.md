@@ -1,6 +1,6 @@
 # A2 - Fichas técnicas diligenciadas
 
-Fecha de elaboración: 3 de diciembre de 2026  
+Fecha de elaboración: 2 de diciembre de 2026
 TRM usada: 1 USD = 4.000 COP  
 IVA: 19%
 
@@ -29,7 +29,7 @@ IVA: 19%
 | Pérdida máxima aceptada | ≤ 15 | minutos | Prueba restauración de réplica o copia incremental |
 | Cobertura de pruebas automatizadas | ≥ 70 | % | Informe de cobertura Vitest/backend en CI |
 
-**Verificación:** [ISO/IEC 25010:2011](https://www.iso.org/standard/35733.html), consultado el 3 de diciembre de 2026.
+**Verificación:** [ISO/IEC 25010:2011](https://www.iso.org/standard/35733.html), consultado el 2 de diciembre de 2026.
 
 ## F2 - Software/servicio de alojamiento
 

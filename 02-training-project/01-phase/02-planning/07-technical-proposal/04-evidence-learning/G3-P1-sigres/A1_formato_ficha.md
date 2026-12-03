@@ -3,8 +3,8 @@
 **Documento:** SIGRES - Propuesta técnica  
 **Variante:** B  
 **Versión:** 1.0  
-**Fecha:** 3 de diciembre de 2026  
-**Estándar base:** ISO/IEC 25010:2011 (SQuaRe), vigente como referencia documental; ISO indica que la edición 2011 fue retirada y recomienda ISO/IEC 25010:2023 para nuevas adquisiciones.
+**Fecha:** 2 de diciembre de 2026
+**Estándar base:** ISO/IEC 25010:2011 (SQuaRe), usada como referencia documental solicitada. ISO indica que esta edición fue retirada y que hay una nueva edición: ISO/IEC 25010:2023.
 
 | N.º | Campo | Descripción / instrucción de diligenciamiento |
 |---:|---|---|
@@ -31,4 +31,4 @@
 
 **Regla de diligenciamiento:** toda característica medible debe contener simultáneamente valor, unidad y método de verificación. Una característica incompleta se considera no verificable.
 
-**Fuente base:** [ISO/IEC 25010:2011 - ISO](https://www.iso.org/standard/35733.html), consultado el 3 de diciembre de 2026.
+**Fuente base:** [ISO/IEC 25010:2011 - ISO](https://www.iso.org/standard/35733.html), consultado el 2 de diciembre de 2026.
