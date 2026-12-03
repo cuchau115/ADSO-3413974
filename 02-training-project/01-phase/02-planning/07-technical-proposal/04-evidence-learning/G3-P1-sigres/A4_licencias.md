@@ -42,6 +42,6 @@ Variante B: 120 usuarios totales, 30 concurrentes, 2 sedes, 36 meses de evaluaci
 
 ## Decisión de licencia para SIGRES
 
-**Seleccionada: Apache License 2.0.**
+**Seleccionada: MIT.**
 
-**Justificación:** permite distribución SaaS y on-premise sin exigir liberación del código fuente, ofrece concesión expresa de patentes y es compatible con las dependencias MIT, BSD y herramientas Apache. Deben evitarse modificaciones directas de componentes GPL y conservarse avisos de terceros. Apache 2.0 ofrece mejor claridad comercial que MIT para el modelo SaaS y evita el copyleft fuerte de GPL-3.0, que podría requerir distribuir cambios. BSD-3 no proporciona concesión de patente tan explícita como Apache.
+**Justificación:** permite distribución SaaS y on-premise sin exigir liberación del código fuente y es compatible con las dependencias React, Go, Vite y BSD presentes en el inventario. Deben conservarse los avisos de terceros y evitarse modificaciones directas de componentes GPL. MIT ofrece bajo riesgo de cumplimiento para el modelo SaaS y no impone la liberación del código fuente propio.

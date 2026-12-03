@@ -1,6 +1,6 @@
 # B1 - Comparativo preliminar de proveedores
 
-**Fecha de revisión de fuentes:** 2 de diciembre de 2026.
+**Fecha de revisión de fuentes:** 4 de diciembre de 2026.
 **Variante:** B: 120 cuentas, 30 usuarios concurrentes y 2 sedes.
 **Importante:** los precios unitarios siguientes son supuestos presupuestales para comparar escenarios; no son cotizaciones ni precios de SKU verificados en los calculadores oficiales. Solicitar cotización y guardar captura/exportación del calculador antes de adjudicar o presentar como precio real.
 
@@ -8,9 +8,9 @@
 
 | Alternativa | Fuente oficial y evidencia | Escenario de costo usado | Estado de evidencia |
 |---|---|---|---|
-| AWS | [EC2 Pricing](https://aws.amazon.com/ec2/pricing/), [RDS Pricing](https://aws.amazon.com/rds/pricing/), [AWS Pricing Calculator](https://calculator.aws/) | 2 instancias de aplicación y servicio MySQL gestionado: **180 USD/mes** supuesto | Página/calculador consultados 2-dic-2026; captura y cotización de SKU pendientes |
-| Azure | [Azure Pricing](https://azure.microsoft.com/en-us/pricing/), [Azure Database for MySQL](https://azure.microsoft.com/en-us/pricing/details/mysql/), [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) | Arquitectura equivalente: **195 USD/mes** supuesto | Página/calculador consultados 2-dic-2026; captura y cotización de SKU pendientes |
-| Google Cloud | [Google Cloud Pricing](https://cloud.google.com/pricing), [Cloud SQL for MySQL](https://cloud.google.com/sql/mysql), [Pricing Calculator](https://cloud.google.com/products/calculator) | Arquitectura equivalente: **175 USD/mes** supuesto | Página/calculador consultados 2-dic-2026; captura y cotización de SKU pendientes |
+| AWS | [EC2 Pricing](https://aws.amazon.com/ec2/pricing/), [RDS Pricing](https://aws.amazon.com/rds/pricing/), [AWS Pricing Calculator](https://calculator.aws/) | 2 instancias de aplicación y servicio MySQL gestionado: **180 USD/mes** supuesto | Página/calculador consultados 4-dic-2026; captura y cotización de SKU pendientes |
+| Azure | [Azure Pricing](https://azure.microsoft.com/en-us/pricing/), [Azure Database for MySQL](https://azure.microsoft.com/en-us/pricing/details/mysql/), [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) | Arquitectura equivalente: **195 USD/mes** supuesto | Página/calculador consultados 4-dic-2026; captura y cotización de SKU pendientes |
+| Google Cloud | [Google Cloud Pricing](https://cloud.google.com/pricing), [Cloud SQL for MySQL](https://cloud.google.com/sql/mysql), [Pricing Calculator](https://cloud.google.com/products/calculator) | Arquitectura equivalente: **175 USD/mes** supuesto | Página/calculador consultados 4-dic-2026; captura y cotización de SKU pendientes |
 
 El escenario mensual de cómputo incluye solo aplicación y base de datos gestionada; almacenamiento persistente, backups, monitoreo, conectividad e implementación aparecen como renglones separados en el TCO. Valores sin IVA antes de aplicar el impuesto en las fórmulas.
 
@@ -18,9 +18,9 @@ El escenario mensual de cómputo incluye solo aplicación y base de datos gestio
 
 | Alternativa | Fuente oficial y evidencia | Precio usado | Estado de evidencia |
 |---|---|---|---|
-| Dell | [Servidores Dell Colombia](https://www.dell.com/es-co/shop/servidores/sc/servidores) | **3.500.000 COP/unidad** supuesto para servidor equivalente de entrada | Consulta 2-dic-2026; redirección de página no permitió verificar un SKU/precio público; cotización pendiente |
-| HPE | [HPE - servidores](https://www.hpe.com/us/en/servers.html) | **3.800.000 COP/unidad** supuesto para servidor equivalente de entrada | Consulta 2-dic-2026; la página oficial no entregó precio verificable; cotización pendiente |
-| Lenovo | [Lenovo ThinkSystem](https://www.lenovo.com/co/es/c/servers-storage/servers/thinksystem/) | **3.600.000 COP/unidad** supuesto para servidor equivalente de entrada | Consulta 2-dic-2026; catálogo oficial sin SKU/precio público verificable; cotización pendiente |
+| Dell | [Servidores Dell Colombia](https://www.dell.com/es-co/shop/servidores/sc/servidores) | **3.500.000 COP/unidad** supuesto para servidor equivalente de entrada | Consulta 4-dic-2026; redirección de página no permitió verificar un SKU/precio público; cotización pendiente |
+| HPE | [HPE - servidores](https://www.hpe.com/us/en/servers.html) | **3.800.000 COP/unidad** supuesto para servidor equivalente de entrada | Consulta 4-dic-2026; la página oficial no entregó precio verificable; cotización pendiente |
+| Lenovo | [Lenovo ThinkSystem](https://www.lenovo.com/co/es/c/servers-storage/servers/thinksystem/) | **3.600.000 COP/unidad** supuesto para servidor equivalente de entrada | Consulta 4-dic-2026; catálogo oficial sin SKU/precio público verificable; cotización pendiente |
 
 Base técnica de comparación: 2 servidores, 16 GB RAM y capacidad equivalente a 4 vCPU por unidad, garantía de 3 años a cotizar. Los precios son supuestos comparativos, no ofertas verificadas.
 
