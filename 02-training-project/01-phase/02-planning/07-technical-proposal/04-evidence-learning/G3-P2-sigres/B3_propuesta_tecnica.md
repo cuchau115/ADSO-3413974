@@ -1,7 +1,7 @@
 # Propuesta técnica SIGRES
 
-**Versión:** 1.1  
-**Fecha:** 4 de diciembre de 2026  
+**Versión:** 1.1
+**Fecha:** 4 de diciembre de 2026
 **Variante:** B — 120 usuarios, 30 concurrentes, 2 sedes, 99,5% de disponibilidad y tope de 70.000.000 COP.
 
 ## 1. Resumen ejecutivo
