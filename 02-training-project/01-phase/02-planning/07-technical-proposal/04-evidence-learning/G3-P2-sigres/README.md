@@ -76,5 +76,8 @@ La reunión se realizó el 4 de diciembre de 2026 entre cuchau115 y TheKelex. Se
 - Commit B2-B3: [presupuesto y propuesta técnica](https://github.com/cuchau115/ADSO-3413974/commit/f431528)
 - Commit B4-B6: [presentación, acta y ANS](https://github.com/cuchau115/ADSO-3413974/commit/1c8b993)
 - Commit B7-README: [ajustes v1.1 y README](https://github.com/cuchau115/ADSO-3413974/commit/90453eb)
+- Corrección de errores: [cálculos y coherencia](https://github.com/cuchau115/ADSO-3413974/commit/615e868)
+- Revisión final: [presupuesto, CPM y acta](https://github.com/cuchau115/ADSO-3413974/commit/0b1b3fa)
+- Enlace Drive: [referencia de grabación](https://github.com/cuchau115/ADSO-3413974/commit/6531141)
 - Acta: [B5_acta_validacion.md](B5_acta_validacion.md)
 - Grabación: [referencia Drive](Reunion/README.md)

@@ -6,7 +6,7 @@
 - **Ficha:** 3413974
 - **Competencia:** 220501094 - Estructurar propuesta técnica de servicios de TI
 - **Aprendiz:** cuchau115
-- **Contraparte:** por confirmar antes del 5 de diciembre de 2026
+- **Contraparte:** TheKelex
 - **Fecha de elaboración:** 2 de diciembre de 2026
 - **Fecha de entrega:** 5 de diciembre de 2026, 6:00 a. m.
 - **Versión:** 1.0
@@ -58,7 +58,7 @@ Una propuesta trazable entre fichas técnicas, condiciones, licencias y costos. 
 
 ## 9. Evidencias y trazabilidad
 
-- Commit P1 A1-A3: `[ENLACE_COMMIT]`
-- Commit P1 A4-A5: `[ENLACE_COMMIT]`
-- Commit P1 A6-README: `[ENLACE_COMMIT]`
-- Validación de contraparte: `[ENLACE_ACTA_O_PENDIENTE]`
+- Commit P1 A1-A3: [fichas y referentes](https://github.com/cuchau115/ADSO-3413974/commit/b1f1f5b)
+- Commit P1 A4-A5: [licencias y condiciones técnicas](https://github.com/cuchau115/ADSO-3413974/commit/b06f86a)
+- Commit P1 A6-README: [costos preliminares](https://github.com/cuchau115/ADSO-3413974/commit/f0fa15a)
+- Validación de contraparte: [acta B5](../G3-P2-sigres/B5_acta_validacion.md) y [referencia de grabación](../G3-P2-sigres/Reunion/README.md)
