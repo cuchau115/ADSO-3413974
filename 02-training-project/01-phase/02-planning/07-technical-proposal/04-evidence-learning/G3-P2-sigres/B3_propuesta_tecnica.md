@@ -6,7 +6,7 @@
 
 ## 1. Resumen ejecutivo
 
-SIGRES reemplaza la operación fragmentada de un restaurante de dos sedes mediante una plataforma integrada con React, Go y MySQL. Entrega pedidos, cocina, menú, inventario, caja, mesas, reportes y administración de usuarios. El precio de venta ajustado es 68.825.375 COP con IVA y margen del 20%, con entrega objetivo en 50 días hábiles, incluyendo el ajuste responsive de 2 días.
+SIGRES reemplaza la operación fragmentada de un restaurante de dos sedes mediante una plataforma integrada con React, Go y MySQL. Entrega pedidos, cocina, menú, inventario, caja, mesas, reportes y administración de usuarios. El precio de venta base es 69.992.550 COP con IVA y margen del 17,31%; la entrega base es de 48 días hábiles. Delivery se plantea como fase 2 separada de 15 días y 3.500.000 COP.
 
 ## 2. Entendimiento
 
@@ -47,8 +47,8 @@ flowchart LR
     CDN[CDN / Balanceador] -->|HTTPS| WEB[Frontend React]
     WEB -->|REST JSON / HTTPS| API1[API Go - Instancia 1]
     WEB -->|REST JSON / HTTPS| API2[API Go - Instancia 2]
-    API1 -->|TCP/JDBC| DB[(MySQL primario)]
-    API2 -->|TCP/JDBC| DB
+    API1 -->|TCP / protocolo MySQL| DB[(MySQL primario)]
+    API2 -->|TCP / protocolo MySQL| DB
     DB -->|Replicación| DBA[(MySQL réplica)]
     DB --> BACK[Servicio de Backup]
     BACK --> BCK[(Backup - 240 GB)]
@@ -77,15 +77,15 @@ Las especificaciones se remiten a A1–A6:
 | T3 | Diseño BD y seguridad | 5 | T2 | Diseño aprobado | 9 | 14 | 9 | 14 | 0 |
 | T4 | Desarrollo backend | 15 | T3 | API completa | 14 | 29 | 14 | 29 | 0 |
 | T5 | Desarrollo frontend responsive | 14 | T3 | UI completa móvil y escritorio | 14 | 28 | 15 | 29 | 1 |
-| T6 | Desarrollo delivery fase 2 | 8 | T4 | Módulo delivery | 29 | 37 | 34 | 42 | 5 |
 | T7 | Integraciones | 6 | T4,T5 | Integraciones aprobadas | 29 | 35 | 36 | 42 | 7 |
 | T8 | Pruebas unitarias | 7 | T4,T5 | Cobertura ≥70% | 29 | 36 | 29 | 36 | 0 |
 | T9 | Carga y recuperación | 5 | T8 | Criterios aprobados | 36 | 41 | 36 | 41 | 0 |
 | T10 | Capacitación | 3 | T7,T9 | Usuarios capacitados | 41 | 44 | 42 | 45 | 1 |
 | T11 | Despliegue y estabilización | 4 | T9 | Producción | 41 | 45 | 41 | 45 | 0 |
-| T12 | Aceptación final | 3 | T10,T11 | Entrega aceptada | 47 | 50 | 47 | 50 | 0 |
+| T12 | Aceptación final | 3 | T10,T11 | Entrega base aceptada | 45 | 48 | 45 | 48 | 0 |
+| T6 | Delivery - fase 2 | 15 | T12 | Fase 2 aceptada | 48 | 63 | 48 | 63 | 0 |
 
-**Ruta crítica base:** T1 → T2 → T3 → T4 → T8 → T9 → T11 → T12. Duración ajustada: 50 días hábiles. El desarrollo delivery permanece fuera del alcance base como fase 2 y no modifica la ruta crítica ni el precio inicial.
+**Ruta crítica de entrega base:** T1 → T2 → T3 → T4 → T8 → T9 → T11 → T12 = 48 días hábiles. **Ruta crítica incluyendo delivery fase 2:** ruta base → T6 = 63 días hábiles. El incremento de 2 días de frontend responsive se absorbe en la holgura de esa rama y no extiende la entrega base.
 
 ## 7. Equipo y roles
 
@@ -101,7 +101,7 @@ Las especificaciones se remiten a A1–A6:
 
 ## 8. Costos
 
-El presupuesto detallado está en B2. El costo con IVA es 55.060.300 COP y el precio de venta es 68.825.375 COP, incluyendo margen del 20%. El módulo delivery de fase 2 tiene un impacto separado de 3.500.000 COP y no se incluye en el precio base.
+El presupuesto detallado está en B2. El costo con IVA y contingencia es 57.876.840 COP; el precio de venta base, al margen ajustado de 17,31%, es 69.992.550 COP. El módulo delivery de fase 2 tiene un impacto separado de 3.500.000 COP y no se incluye en el tope/precio base.
 
 ## 9. Matriz de riesgos
 

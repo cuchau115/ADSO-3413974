@@ -4,7 +4,7 @@
 - Autor: cuchau115.
 - Contraparte: TheKelex.
 - Medio: Microsoft Teams.
-- Enlace de grabación: pendiente de adjuntar.
+- Enlace de grabación (Drive): ver [Reunion/README.md](Reunion/README.md); falta completar el enlace compartido.
 
 ## Participantes
 
@@ -22,8 +22,7 @@ Se realizó una reunión virtual entre cuchau115 y TheKelex para validar alcance
 ## Confirmación escrita
 
 - Contraparte: TheKelex.
-- Referencia digital: pendiente de adjuntar.
-- Estado: no cerrar formalmente hasta adjuntar correo o captura autenticada por TheKelex.
+- Estado: Acta firmada por TheKelex el 4 de diciembre de 2026. El correo personal se omite de la copia del repositorio.
 
 ## Conclusiones
 

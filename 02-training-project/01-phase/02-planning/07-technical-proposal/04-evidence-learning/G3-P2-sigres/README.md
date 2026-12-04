@@ -36,6 +36,7 @@ Se reutilizan A1–A6 del Producto 1, el stack React/Go/MySQL, Docker Compose, S
 | B3 | Propuesta técnica | [B3_propuesta_tecnica.md](B3_propuesta_tecnica.md) |
 | B4 | Presentación | [B4_presentacion.md](B4_presentacion.md) |
 | B5 | Acta de validación | [B5_acta_validacion.md](B5_acta_validacion.md) |
+| Evidencia | Grabación de reunión | [Enlace Drive](Reunion/README.md) |
 | B6 | Contrato, TdR y ANS | [B6_contrato_tdr_ans.md](B6_contrato_tdr_ans.md) |
 | B7 | Ajustes v1.1 | [B7_v1.1_ajustes.md](B7_v1.1_ajustes.md) |
 
@@ -45,11 +46,11 @@ Se comparan AWS, Azure y Google Cloud para hosting y Dell, HPE y Lenovo para har
 
 ## 5. Arquitectura y cronograma
 
-La arquitectura incluye CDN, frontend, dos instancias API, MySQL primario/réplica, backup y monitoreo. El EDT contiene 12 tareas y ruta crítica de 48 días hábiles.
+La arquitectura incluye CDN, frontend, dos instancias API, MySQL primario/réplica, backup y monitoreo. El EDT contiene 12 tareas: 48 días hábiles para el alcance base y 15 días adicionales para delivery fase 2.
 
 ## 6. Validación
 
-La reunión se realizó el 4 de diciembre de 2026 entre cuchau115 y TheKelex. Se documentaron cuatro sugerencias con clasificación y efectos de costo/plazo.
+La reunión se realizó el 4 de diciembre de 2026 entre cuchau115 y TheKelex. Se documentaron cuatro sugerencias con clasificación y efectos de costo/plazo. El enlace de Drive queda pendiente de agregar.
 
 ## 7. Supuestos y ajustes
 
@@ -62,18 +63,18 @@ La reunión se realizó el 4 de diciembre de 2026 entre cuchau115 y TheKelex. Se
 
 ## 8. Resultado económico
 
-- Subtotal sin IVA: 46.936.000 COP.
+- Subtotal sin IVA: 47.936.000 COP.
 - Contingencia: 700.000 COP.
-- Descuento comercial: 686.840 COP.
-- Total con IVA: 55.869.500 COP.
-- Margen: 20% sobre precio.
-- Precio de venta: 69.836.875 COP.
+- Total con IVA: 57.876.840 COP.
+- Margen: 17,31% sobre precio.
+- Precio de venta base: 69.992.550 COP.
+- Delivery fase 2: 3.500.000 COP adicionales, cotizados fuera del precio base.
 
 ## 9. Trazabilidad y commits
 
-- Producto 1: `[ENLACE_COMMIT_P1]`
-- Commit B1: `[ENLACE_COMMIT_B1]`
-- Commit B2-B3: `[ENLACE_COMMIT_B2_B3]`
-- Commit B4-B6: `[ENLACE_COMMIT_B4_B6]`
-- Commit B7-README: `[ENLACE_COMMIT_B7_README]`
-- Acta: `[ENLACE_ACTA]`
+- Producto 1: [commit A6/P1](https://github.com/cuchau115/ADSO-3413974/commit/f0fa15a)
+- Commit B2-B3: [presupuesto y propuesta técnica](https://github.com/cuchau115/ADSO-3413974/commit/f431528)
+- Commit B4-B6: [presentación, acta y ANS](https://github.com/cuchau115/ADSO-3413974/commit/1c8b993)
+- Commit B7-README: [ajustes v1.1 y README](https://github.com/cuchau115/ADSO-3413974/commit/90453eb)
+- Acta: [B5_acta_validacion.md](B5_acta_validacion.md)
+- Grabación: [referencia Drive](Reunion/README.md)

@@ -16,7 +16,7 @@
 | Dependencias OSS | Licencias | Directo | Único | 0 | 1 | `Conjunto revisado` | 0 | 0 | Frontend / API / Base de datos |
 | Cómputo y MySQL gestionado | Nube y operación | Directo | Recurrente | 700.000 | 12 | `175 USD × 4.000 × meses` | 8.400.000 | 25.200.000 | API / Base de datos |
 | Almacenamiento aplicación | Nube y operación | Directo | Recurrente | 40.000 | 12 | `100 GB × 0,10 USD × 4.000 × meses` | 480.000 | 1.440.000 | Base de datos / Backup |
-| Conectividad por sede | Hardware / Infraestructura | Directo | Recurrente | 140.000 | 12 | `2 sedes × 35 USD × 4.000 × meses` | 1.680.000 | 5.040.000 | CDN / Frontend / API |
+| Conectividad por sede | Hardware / Infraestructura | Directo | Recurrente | 280.000 | 12 | `2 sedes × 35 USD × 4.000 × meses` | 3.360.000 | 10.080.000 | CDN / Frontend / API |
 | UPS por sede | Hardware / Infraestructura | Directo | Único | 1.000.000 | 2 | `2 × 250 USD × 4.000` | 2.000.000 | 2.000.000 | Excluido - respaldo eléctrico local |
 | TPV/tablets | Hardware / Infraestructura | Directo | Único | 2.000.000 | 4 | `4 × 500 USD × 4.000` | 8.000.000 | 8.000.000 | Frontend / Sedes |
 | Monitoreo y logs | Nube y operación | Indirecto | Recurrente | 320.000 | 12 | `80 USD × 4.000 × meses` | 3.840.000 | 11.520.000 | Monitoreo |
@@ -30,15 +30,26 @@
 
 | Concepto | Fórmula | COP |
 |---|---|---:|
-| Subtotal 12 meses sin IVA | `SUMA(Subtotal 12m)` | 46.256.000 |
+| Subtotal 12 meses sin IVA | `SUMA(Subtotal 12m)` | 47.936.000 |
 | Contingencia | `Suma VE riesgos R1-R6 mitigados/transferidos` | 700.000 |
-| Subtotal con contingencia | `Subtotal + Contingencia` | 46.956.000 |
-| Descuento comercial negociado | `Ajuste del presupuesto para preservar el tope` | -686.840 |
-| Total sin IVA | `Subtotal con contingencia + descuento` | 46.269.160 |
-| IVA 19% | `Total sin IVA × 19%` | 8.791.140 |
-| Total con IVA | `Total sin IVA + IVA` | 55.060.300 |
-| Margen | `20% sobre precio` | 20% |
-| Utilidad | `Costo con IVA × 20% / 80%` | 13.765.075 |
-| Precio de venta | `Costo con IVA / (1 - 20%)` | 68.825.375 |
+| Subtotal con contingencia | `Subtotal + Contingencia` | 48.636.000 |
+| Descuento comercial | `No aplicado` | 0 |
+| Total sin IVA | `Subtotal con contingencia` | 48.636.000 |
+| IVA 19% | `Total sin IVA × 19%` | 9.240.840 |
+| Total con IVA | `Total sin IVA + IVA` | 57.876.840 |
+| Margen | `17,31% sobre precio` | 17,31% |
+| Utilidad | `Costo con IVA × 17,31% / (1 - 17,31%)` | 12.115.710 |
+| Precio de venta | `Costo con IVA / (1 - 17,31%)` | 69.992.550 |
 
-El precio de venta queda 1.174.625 COP por debajo del tope de 70.000.000 COP.
+El precio de venta queda 7.450 COP por debajo del tope de 70.000.000 COP. El margen se ajustó desde 20% para conservar el alcance, incluir conectividad y reserva de riesgos sin superar el tope.
+
+### Horizonte de 36 meses
+
+| Concepto | Fórmula | COP |
+|---|---|---:|
+| Subtotal 36 meses sin IVA | `SUMA(Subtotal 36m)` | 95.168.000 |
+| Contingencia | Reserva única de riesgos | 700.000 |
+| Total 36 meses con IVA | `(95.168.000 + 700.000) × 1,19` | 114.082.920 |
+| Precio de venta 36 meses al margen 17,31% | `114.082.920 / (1 - 17,31%)` | 137.964.591 |
+
+El tope de 70.000.000 COP aplica al primer año. Los costos de fase 2 de delivery (+3.500.000 COP) se cotizan aparte y requieren aprobación presupuestal si se ejecutan dentro del mismo año.

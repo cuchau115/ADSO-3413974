@@ -61,12 +61,12 @@ TRM presupuestal: 4.000 COP/USD. IVA: 19%. Los tres casos comparten los mismos s
 | Almacenamiento app | `100 GB×0,10 USD×4.000×36×1,19` | 1.713.600 | 1.713.600 |
 | Backups | `240 GB×0,05 USD×4.000×36×1,19` | 2.056.320 | 2.056.320 |
 | Monitoreo/logs | `80 USD/mes×4.000×36×1,19` | 13.708.800 | 13.708.800 |
-| Conectividad dos sedes | `35 USD/mes×2×4.000×36×1,19` | 14.313.600 | 14.313.600 |
+| Conectividad dos sedes | `35 USD/mes×2×4.000×36×1,19` | 11.995.200 | 11.995.200 |
 | Implementación inicial | `40 horas×12 USD×4.000×1,19` | 2.284.800 | 2.284.800 |
 | TPV/tablets | `4×500 USD×4.000×1,19` | 9.520.000 | 9.520.000 |
-| **TCO cloud a 36 meses** | **Suma de componentes** | **77.012.320** | **77.869.120** |
+| **TCO cloud a 36 meses** | **Suma de componentes** | **74.693.920** | **75.550.720** |
 
-Azure con el mismo alcance y supuestos: `77.012.320 + (195-175) USD/mes × 4.000 × 36 × 1,19` = **80.439.520 COP**.
+Azure con el mismo alcance y supuestos: `74.693.920 + (195-175) USD/mes × 4.000 × 36 × 1,19` = **78.121.120 COP**.
 
 ## 5. TCO estimado a 36 meses - servidores físicos
 
