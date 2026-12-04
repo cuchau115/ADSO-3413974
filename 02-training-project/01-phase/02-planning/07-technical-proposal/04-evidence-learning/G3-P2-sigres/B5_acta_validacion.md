@@ -4,7 +4,7 @@
 - Autor: cuchau115.
 - Contraparte: TheKelex.
 - Medio: Microsoft Teams.
-- Enlace de grabación (Drive): ver [Reunion/README.md](Reunion/README.md); falta completar el enlace compartido.
+- Enlace de grabación (Drive): ver [Reunion/README.md](Reunion/README.md).
 
 ## Participantes
 

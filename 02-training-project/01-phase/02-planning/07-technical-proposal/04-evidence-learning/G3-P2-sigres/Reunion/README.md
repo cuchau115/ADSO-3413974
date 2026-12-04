@@ -3,6 +3,6 @@
 - Fecha: 4 de diciembre de 2026.
 - Participantes: cuchau115 y TheKelex.
 - Archivo de video: grabación original almacenada en Google Drive; no se incluye el MP4 de 453 MB en Git.
-- Enlace: `[PEGAR_ENLACE_DE_DRIVE_CON_ACCESO_AUTORIZADO]`
+- Enlace: [Grabación de la reunión](https://drive.google.com/drive/folders/1ZQcGJtqPDhjrcbE1aAhMq-n2mosgmJaY?usp=drive_link)
 
-Reemplazar el marcador por el enlace compartido cuando esté disponible y comprobar que el acceso esté limitado a las personas autorizadas.
+El enlace apunta a una carpeta de Drive; verifica que las personas evaluadoras tengan permiso de acceso.
